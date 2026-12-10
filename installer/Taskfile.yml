@@ -8,3 +8,12 @@ tasks:
     cmds:
       - go run ./cmd/ripple
     silent: true
+
+  build:windows:
+    desc: Build ripple.exe for Windows (amd64) into dist/
+    env:
+      GOOS: windows
+      GOARCH: amd64
+      CGO_ENABLED: "0"
+    cmds:
+      - go build -trimpath -ldflags "-s -w" -o dist/ripple.exe ./cmd/ripple
