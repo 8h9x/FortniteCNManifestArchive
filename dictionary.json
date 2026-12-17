@@ -415,6 +415,11 @@
         "manifestUrl":  "https://raw.githubusercontent.com/8h9x/FortniteCNManifestArchive/refs/heads/main/manifests/78ee30177547638fc5a284a9a18d3b88_version.list"
     },
     {
+        "cl":  "9.00-CL-6346007-CN",
+        "wegameVer":  "169",
+        "manifestUrl":  "https://raw.githubusercontent.com/8h9x/FortniteCNManifestArchive/refs/heads/main/manifests/0b35863b3759d2ee367fa6b5a8b25f27_version.list"
+    },
+    {
         "cl":  "9.01-CL-6428087-CN",
         "wegameVer":  "172",
         "manifestUrl":  "https://raw.githubusercontent.com/8h9x/FortniteCNManifestArchive/refs/heads/main/manifests/09193b267824200c157381cdaff7ced3_version.list"
@@ -620,9 +625,34 @@
         "manifestUrl":  "https://raw.githubusercontent.com/8h9x/FortniteCNManifestArchive/refs/heads/main/manifests/b4e084d662d3a2ba9d3f09956f16bb8d_version.list"
     },
     {
+        "cl":  "Unknown",
+        "wegameVer":  "225",
+        "manifestUrl":  "https://raw.githubusercontent.com/8h9x/FortniteCNManifestArchive/refs/heads/main/manifests/a1d326b8de5eee8c20a58a9df6ad5b02_version.list"
+    },
+    {
         "cl":  "12.21-CL-12353830-CN",
         "wegameVer":  "226",
         "manifestUrl":  "https://raw.githubusercontent.com/8h9x/FortniteCNManifestArchive/refs/heads/main/manifests/40f95c47d8acdc5fd0863e0377912a7d_version.list"
+    },
+    {
+        "cl":  "Unknown",
+        "wegameVer":  "227",
+        "manifestUrl":  "https://raw.githubusercontent.com/8h9x/FortniteCNManifestArchive/refs/heads/main/manifests/79c87364bb152ae978bce941428a6d2f_version.list"
+    },
+    {
+        "cl":  "Unknown",
+        "wegameVer":  "228",
+        "manifestUrl":  "https://raw.githubusercontent.com/8h9x/FortniteCNManifestArchive/refs/heads/main/manifests/7cd0f26a5dbdf3f3d85a038db1f8410b_version.list"
+    },
+    {
+        "cl":  "Unknown",
+        "wegameVer":  "229",
+        "manifestUrl":  "https://raw.githubusercontent.com/8h9x/FortniteCNManifestArchive/refs/heads/main/manifests/377a5f338784299fe1f0c60057f26512_version.list"
+    },
+    {
+        "cl":  "Unknown",
+        "wegameVer":  "230",
+        "manifestUrl":  "https://raw.githubusercontent.com/8h9x/FortniteCNManifestArchive/refs/heads/main/manifests/214324c5638b671a0b58323cc07ed0ed_version.list"
     },
     {
         "cl":  "12.41-CL-12905909-CN",
@@ -633,6 +663,16 @@
         "cl":  "12.50-CL-13044369-CN",
         "wegameVer":  "232",
         "manifestUrl":  "https://raw.githubusercontent.com/8h9x/FortniteCNManifestArchive/refs/heads/main/manifests/67b39240b4943bc444b3582c8e0ec830_version.list"
+    },
+    {
+        "cl":  "12.60-CL-13481406-CN",
+        "wegameVer":  "233",
+        "manifestUrl":  "https://raw.githubusercontent.com/8h9x/FortniteCNManifestArchive/refs/heads/main/manifests/b2a087253304bbaec9d8e154724f6c66_version.list"
+    },
+    {
+        "cl":  "12.60-CL-13481406-CN",
+        "wegameVer":  "234",
+        "manifestUrl":  "https://raw.githubusercontent.com/8h9x/FortniteCNManifestArchive/refs/heads/main/manifests/cccda9faaf3ae1f66fc36135d10c98b0_version.list"
     },
     {
         "cl":  "12.61-CL-13498980-CN",
@@ -715,9 +755,24 @@
         "manifestUrl":  "https://raw.githubusercontent.com/8h9x/FortniteCNManifestArchive/refs/heads/main/manifests/f05ae68751b39373bdb4645ea3963948_version.list"
     },
     {
+        "cl":  "14.60-CL-14782798-CN",
+        "wegameVer":  "252",
+        "manifestUrl":  "https://raw.githubusercontent.com/8h9x/FortniteCNManifestArchive/refs/heads/main/manifests/f86386d361b8d424da70f55d21a8db99_version.list"
+    },
+    {
+        "cl":  "15.00-CL-14804700-CN",
+        "wegameVer":  "253",
+        "manifestUrl":  "https://raw.githubusercontent.com/8h9x/FortniteCNManifestArchive/refs/heads/main/manifests/758e26abd780d6d6ab51d57dd071c6cf_version.list"
+    },
+    {
         "cl":  "15.10-CL-14904303-CN",
         "wegameVer":  "254",
         "manifestUrl":  "https://raw.githubusercontent.com/8h9x/FortniteCNManifestArchive/refs/heads/main/manifests/4881714074f83c1feb3811f71118bfc6_version.list"
+    },
+    {
+        "cl":  "15.10-CL-14937626-CN",
+        "wegameVer":  "255",
+        "manifestUrl":  "https://raw.githubusercontent.com/8h9x/FortniteCNManifestArchive/refs/heads/main/manifests/3714067e0f87e94a0cf917511901b4ec_version.list"
     },
     {
         "cl":  "15.20-CL-15033494-CN",
@@ -728,6 +783,11 @@
         "cl":  "15.21-CL-15083856-CN",
         "wegameVer":  "257",
         "manifestUrl":  "https://raw.githubusercontent.com/8h9x/FortniteCNManifestArchive/refs/heads/main/manifests/0ac3722f5d60493b52a74a351bb7ab98_version.list"
+    },
+    {
+        "cl":  "15.30-CL-15233634-CN",
+        "wegameVer":  "258",
+        "manifestUrl":  "https://raw.githubusercontent.com/8h9x/FortniteCNManifestArchive/refs/heads/main/manifests/b95a266be8a0e5fd70a8889bd11c79d3_version.list"
     },
     {
         "cl":  "15.30-CL-15321186-CN",
